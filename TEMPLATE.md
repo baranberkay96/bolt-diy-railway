@@ -1,10 +1,10 @@
-# bolt.diy v1 AI Web App Builder (Password-Protected): Railway template spec
+# bolt.diy AI Web App Builder (Password-Protected): Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **bolt.diy v1 AI Web App Builder (Password-Protected)** (major version of the pinned v1.0.3) |
+| Name | **bolt.diy AI Web App Builder (Password-Protected)** (major version of the pinned v1.0.3) |
 | Description | Prompt, run and edit full-stack apps in the browser with any LLM. (65 chars) |
 | Category | AI/ML |
 | Tags | bolt.diy, bolt, ai-coding, app-builder, webcontainers, llm, openai, anthropic, openrouter, vibe-coding |

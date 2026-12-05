@@ -1,5 +1,5 @@
 {
-  "name": "bolt.diy v1 AI Web App Builder (Password-Protected)",
+  "name": "bolt.diy AI Web App Builder (Password-Protected)",
   "description": "Prompt, run and edit full-stack apps in the browser with any LLM.",
   "category": "AI/ML",
   "tags": [
@@ -166,5 +166,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "bolt.diy v1 AI Web App Builder (Password-Protected)"
 }
